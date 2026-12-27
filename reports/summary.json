@@ -1,0 +1,75 @@
+{
+ "collisions": 583444,
+ "date_min": "2021-01-01",
+ "date_max": "2026-11-08",
+ "casualties": 741287,
+ "council_areas": {
+  "E": 290,
+  "W": 22
+ },
+ "panel_rows": 19344,
+ "panel_months": 62,
+ "share20_wales_2023Q2": 0.13333333333333333,
+ "share20_wales_2025": 0.7781082917332638,
+ "share20_england_2025": 0.2777650182991634,
+ "did": {
+  "coll_built": {
+   "effect": -0.1945,
+   "lo": -0.2785,
+   "hi": -0.1008,
+   "p": 0.0001
+  },
+  "cas_built": {
+   "effect": -0.188,
+   "lo": -0.2709,
+   "hi": -0.0956,
+   "p": 0.0002
+  },
+  "ksi_built": {
+   "effect": -0.1488,
+   "lo": -0.2429,
+   "hi": -0.043,
+   "p": 0.007
+  },
+  "pedcyc_built": {
+   "effect": -0.2308,
+   "lo": -0.3127,
+   "hi": -0.1392,
+   "p": 0.0
+  },
+  "cas_fast": {
+   "effect": 0.047,
+   "lo": -0.0191,
+   "hi": 0.1176,
+   "p": 0.1674
+  }
+ },
+ "pre_trend_cas_built": {
+  "per_year": 0.0165,
+  "p": 0.4962
+ },
+ "pre_trend_ksi_built": {
+  "per_year": 0.0398,
+  "p": 0.3793
+ },
+ "event_pre_max_abs": 0.12783987350972062,
+ "event_post_mean": -0.19197951521951948,
+ "wales_cas_built_per_year": {
+  "before": 2366,
+  "after": 1784
+ },
+ "wales_ksi_built_per_year": {
+  "before": 602,
+  "after": 526
+ },
+ "wales_raw_change_cas_built": -0.24600676227119045,
+ "england_raw_change_cas_built": -0.07145655682635388,
+ "wales_casualties_avoided_per_year": 413,
+ "wales_ksi_avoided_per_year": 92,
+ "child_ped_ratio_most_vs_least_deprived": 4.786494538232374,
+ "all_cas_ratio_most_vs_least_deprived": 1.8371122800653001,
+ "peak_dow_hour": [
+  6,
+  15
+ ]
+}
